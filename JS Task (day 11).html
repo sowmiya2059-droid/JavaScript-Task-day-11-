@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Task11(17.12) </title>
+</head>
+<body>
+   <h1>Task 1</h1>
+   <h2>Write a function to add two numbers and return the result</h2>
+   <script>
+  function addNumbers(a, b) {
+    return a + b;
+  }
+
+  // Example usage
+  let result = addNumbers(10, 20);
+  console.log(result); // Output: 30
+</script><hr>
+
+<h1>Task 2</h1>
+<h2>Create a program that checks if a number is positive, negative, or zero</h2>
+<script>
+  function checkNumber(num) {
+    if (num > 0) {
+      return "Positive number";
+    } else if (num < 0) {
+      return "Negative number";
+    } else {
+      return "Zero";
+    }
+  }
+
+  // Example usage
+  let number = -5;
+  console.log(checkNumber(number)); // Output: Negative number
+</script><hr>
+
+<h1>Task 3</h1>
+<h2>Use a for loop to print numbers from 1 to 10</h2>
+<script>
+  for (let i = 1; i <= 10; i++) {
+    console.log(i);
+  }
+</script><hr>
+
+<h1>Task 4</h1>
+<h2>Use a while loop to count down from 5 to 1</h2>
+<script>
+  let i = 5;
+
+  while (i >= 1) {
+    console.log(i);
+    i--;
+  }
+</script><hr>
+
+<h1>Task 5</h1>
+<h2>Create an object representing a car (model, year, color), and display its properties</h2>
+<script>
+  // Create car object
+  let car = {
+    model: "Toyota Corolla",
+    year: 2022,
+    color: "White"
+  };
+
+  // Display properties
+  console.log("Model:", car.model);
+  console.log("Year:", car.year);
+  console.log("Color:", car.color);
+</script><hr>
+
+<h1>Task 6</h1>
+<h2>Add and remove elements from an array of fruits</h2>
+<script>
+  // Create an array
+  let fruits = ["Apple", "Banana", "Orange"];
+
+  // Add elements
+  fruits.push("Mango");        // Add to end
+  fruits.unshift("Grapes");    // Add to beginning
+
+  // Remove elements
+  fruits.pop();                // Remove from end
+  fruits.shift();              // Remove from beginning
+
+  // Display result
+  console.log(fruits);
+</script><hr>
+
+<h1>Task 7</h1>
+<h2>Write a function to check if a number is prime</h2>
+<script>
+  function isPrime(num) {
+    if (num <= 1) return false;
+
+    for (let i = 2; i <= Math.sqrt(num); i++) {
+      if (num % i === 0) {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  // Example usage
+  let Number = 7;
+
+  if (isPrime(Number)) {
+    console.log(Number + " is a Prime number");
+  } else {
+    console.log(Number + " is NOT a Prime number");
+  }
+</script><hr>
+
+<h1>Task 8</h1>
+<h2>Create a program that calculates the factorial of a number</h2>
+<script>
+  function factorial(n) {
+    if (n < 0) {
+      return "Factorial not defined for negative numbers";
+    }
+
+    let result = 1;
+    for (let i = 1; i <= n; i++) {
+      result *= i;
+    }
+    return result;
+  }
+
+  let nUmber = 5;
+  console.log("Factorial of " + nUmber + " is:", factorial(nUmber));
+</script><hr>
+
+<h1>Task 9</h1>
+<h2>Create a function that returns the largest number in an array</h2>
+<script>
+  function findLargest(arr) {
+    let largest = arr[0];
+
+    for (let i = 1; i < arr.length; i++) {
+      if (arr[i] > largest) {
+        largest = arr[i];
+      }
+    }
+    return largest;
+  }
+
+  let numbers = [10, 45, 23, 89, 5];
+  console.log("Largest number:", findLargest(numbers));
+</script><hr>
+
+<h1>Task 10</h1>
+<h2>Create a nested object, and access inner values</h2>
+<script>
+  // Create a nested object
+  let student = {
+    name: "Rahul",
+    age: 20,
+    course: "Computer Science",
+    address: {
+      city: "Chennai",
+      state: "Tamil Nadu",
+      pincode: 600001
+    },
+    marks: {
+      math: 85,
+      science: 90,
+      english: 88
+    }
+  };
+
+  // Access inner values
+  console.log("Name:", student.name);
+  console.log("City:", student.address.city);
+  console.log("State:", student.address.state);
+  console.log("Math Marks:", student.marks.math);
+  console.log("Science Marks:", student.marks.science);
+</script><hr>
+
+<h1>Task 11</h1>
+<h2>Use switch to display the day of the week based on a number (1–7)</h2>
+<script>
+  function getDay(dayNumber) {
+    let day;
+
+    switch (dayNumber) {
+      case 1:
+        day = "Monday";
+        break;
+      case 2:
+        day = "Tuesday";
+        break;
+      case 3:
+        day = "Wednesday";
+        break;
+      case 4:
+        day = "Thursday";
+        break;
+      case 5:
+        day = "Friday";
+        break;
+      case 6:
+        day = "Saturday";
+        break;
+      case 7:
+        day = "Sunday";
+        break;
+      default:
+        day = "Invalid day number";
+    }
+
+    return day;
+  }
+
+  // Example usage
+  let nuMber = 5;
+  console.log(getDay(nuMber)); // Friday
+</script><hr>
+
+<h1>Task 12</h1>
+<h2>Use Math.random() to simulate a dice roll (1 to 6)</h2>
+<script>
+  function rollDice() {
+    return Math.floor(Math.random() * 6) + 1;
+  }
+
+  // Example usage
+  let diceValue = rollDice();
+  console.log("Dice rolled:", diceValue);
+</script><hr>
+
+<h1>Task 13</h1>
+<h2>Create a function that reverses a string and prints it</h2>
+
+<script>
+function reverseString(str) {
+    // Split the string into an array, reverse it, and join it back
+    let reversed = str.split('').reverse().join('');
+    console.log(reversed); // Print the reversed string
+}
+
+reverseString("Hello World"); // Output: "dlroW olleH"
+</script><hr>
+
+<h1>Task 14</h1>
+<h2>Use increment (++) and decrement (--) operators on a variable</h2>
+<script>
+let num = 5;
+
+console.log("Original value: " + num); // 5
+
+// Increment by 1
+num++;
+console.log("After increment (num++): " + num); // 6
+
+// Increment using prefix
+++num;
+console.log("After prefix increment (++num): " + num); // 7
+
+// Decrement by 1
+num--;
+console.log("After decrement (num--): " + num); // 6
+
+// Decrement using prefix
+--num;
+console.log("After prefix decrement (--num): " + num); // 5
+</script><hr>
+
+<h1>Task 15</h1>
+<h2>Write a program to swap two numbers using a third variable</h2>
+
+<script>
+let A = 10;
+let B = 20;
+
+console.log("Before swapping:");
+console.log("A = " + A + ", B = " + B);
+
+// Using a third variable to swap
+let temp = A;
+A = B;
+B = temp;
+
+console.log("After swapping:");
+console.log("A = " + A + ", B = " + B);
+</script><hr>
+
+<h1>Task 16</h1>
+<h2>Write a program to find the largest of 3 numbers using logical operators</h2>
+<script>
+let a = 10;
+let b = 25;
+let c = 15;
+
+let largest;
+
+// Using logical AND (&&) operator
+if (a > b && a > c) {
+    largest = a;
+} else if (b > a && b > c) {
+    largest = b;
+} else {
+    largest = c;
+}
+
+console.log("The largest number is: " + largest);
+</script><hr>
+
+<h1>Task 17</h1>
+<h2>Create a calculator that supports +, -, *, /, and % operators using if-else</h2>
+
+<script>
+function calculator(num1, num2, operator) {
+    let result;
+
+    if (operator === "+") {
+        result = num1 + num2;
+    } else if (operator === "-") {
+        result = num1 - num2;
+    } else if (operator === "*") {
+        result = num1 * num2;
+    } else if (operator === "/") {
+        if (num2 !== 0) {
+            result = num1 / num2;
+        } else {
+            return "Error: Division by zero!";
+        }
+    } else if (operator === "%") {
+        if (num2 !== 0) {
+            result = num1 % num2;
+        } else {
+            return "Error: Division by zero!";
+        }
+    } else {
+        return "Invalid operator!";
+    }
+
+    return "Result: " + result;
+}
+
+// Example usage
+console.log(calculator(10, 5, "+")); // 15
+console.log(calculator(10, 5, "-")); // 5
+console.log(calculator(10, 5, "*")); // 50
+console.log(calculator(10, 5, "/")); // 2
+console.log(calculator(10, 5, "%")); // 0
+console.log(calculator(10, 0, "/")); // Error: Division by zero
+console.log(calculator(10, 5, "^")); // Invalid operator
+</script><hr>
+
+<h1>Task 18</h1>
+<h2>Check whether a number is even or odd using modulus operator</h2>
+<script>
+function checkEvenOdd(num) {
+    if (num % 2 === 0) {
+        console.log(num + " is even.");
+    } else {
+        console.log(num + " is odd.");
+    }
+}
+
+// Example usage
+checkEvenOdd(10); // Output: 10 is even.
+checkEvenOdd(7);  // Output: 7 is odd.
+</script><hr>
+
+<h1>Task 19</h1>
+<h2>Use ternary operator to check if age >= 18 (Eligible for vote)</h2>
+
+<script>
+let age = 20;
+
+// Using ternary operator
+let eligibility = (age >= 18) ? "Eligible to vote" : "Not eligible to vote";
+
+console.log("Age: " + age);
+console.log(eligibility);
+</script><hr>
+
+<h1>Task 20</h1>
+<h2>Demonstrate the difference between == and === operators</h2>
+<script>
+let num1 = 5;       // number
+let num2 = "5";     // string
+
+// Using double equals (==) - equality (type coercion allowed)
+if (num1 == num2) {
+    console.log(num1 + " == " + num2 + " is TRUE");
+} else {
+    console.log(num1 + " == " + num2 + " is FALSE");
+}
+
+// Using triple equals (===) - strict equality (no type coercion)
+if (num1 === num2) {
+    console.log(num1 + " === " + num2 + " is TRUE");
+} else {
+    console.log(num1 + " === " + num2 + " is FALSE");
+}
+</script><hr>
+
+<h1>Task 21</h1>
+<h2>Create a program to check if a number is divisible by both 3 and 5</h2>
+<script>
+function checkDivisible(num) {
+    if (num % 3 === 0 && num % 5 === 0) {
+        console.log(num + " is divisible by both 3 and 5.");
+    } else {
+        console.log(num + " is NOT divisible by both 3 and 5.");
+    }
+}
+
+// Example usage
+checkDivisible(15);  // Output: 15 is divisible by both 3 and 5.
+checkDivisible(10);  // Output: 10 is NOT divisible by both 3 and 5.
+checkDivisible(9);   // Output: 9 is NOT divisible by both 3 and 5.
+</script><hr>
+
+<h1>Task 22</h1>
+<h2>Use assignment operators (+=, -=) to modify values inside a loop</h2>
+<script>
+let sum = 0;
+let total = 50;
+
+// Using += operator to add numbers from 1 to 5
+for (let i = 1; i <= 5; i++) {
+    sum += i; // equivalent to sum = sum + i
+    console.log("After adding " + i + ", sum = " + sum);
+}
+
+// Using -= operator to subtract numbers from total
+for (let i = 1; i <= 5; i++) {
+    total -= i; // equivalent to total = total - i
+    console.log("After subtracting " + i + ", total = " + total);
+}
+</script><hr>
+
+<h1>Task 23</h1>
+<h2>Find the square and cube of a number using the ** operator</h2>
+<script>
+let nUm = 4;
+
+// Using ** operator
+let square = nUm ** 2;  // num raised to power 2
+let cube = nUm ** 3;    // num raised to power 3
+
+console.log("Number: " + nUm);
+console.log("Square: " + square); // 16
+console.log("Cube: " + cube);     // 64
+</script><hr>
+
+<h1>Task 24</h1>
+<h2>Check if a given year is a century year (ends with 00 and divisible by 400)</h2>
+<script>
+function isCenturyYear(year) {
+    // Check if year ends with 00 and is divisible by 400
+    if (year % 100 === 0 && year % 400 === 0) {
+        console.log(year + " is a century year divisible by 400.");
+    } else {
+        console.log(year + " is NOT a century year divisible by 400.");
+    }
+}
+
+// Example usage
+isCenturyYear(2000);  // Output: 2000 is a century year divisible by 400.
+isCenturyYear(1900);  // Output: 1900 is NOT a century year divisible by 400.
+isCenturyYear(2024);  // Output: 2024 is NOT a century year divisible by 400.
+</script><hr>
+
+<h1>Task 25</h1>
+<h2>Write a program to check if a character is a vowel or consonant</h2>
+
+<script>
+function checkVowelOrConsonant(char) {
+    // Convert character to lowercase to handle uppercase inputs
+    char = char.toLowerCase();
+
+    // Check if the character is a letter
+    if (char.length === 1 && char >= 'a' && char <= 'z') {
+        // Check if it's a vowel
+        if (char === 'a' || char === 'e' || char === 'i' || char === 'o' || char === 'u') {
+            console.log(char + " is a vowel.");
+        } else {
+            console.log(char + " is a consonant.");
+        }
+    } else {
+        console.log("Invalid input! Please enter a single alphabet character.");
+    }
+}
+
+// Example usage
+checkVowelOrConsonant('A'); // Output: A is a vowel.
+checkVowelOrConsonant('b'); // Output: b is a consonant.
+checkVowelOrConsonant('1'); // Output: Invalid input!
+</script><hr>
+
+<h1>Task 26</h1>
+<h2>Use if-else to check if a number is a multiple of 10</h2>
+<script>
+function isMultipleOfTen(num) {
+    if (num % 10 === 0) {
+        console.log(num + " is a multiple of 10.");
+    } else {
+        console.log(num + " is NOT a multiple of 10.");
+    }
+}
+
+// Example usage
+isMultipleOfTen(50);  // Output: 50 is a multiple of 10.
+isMultipleOfTen(23);  // Output: 23 is NOT a multiple of 10.
+</script><hr>
+
+<h1>Task 27</h1>
+<h2>Compare two numbers and print the greater one</h2>
+<script>
+function findGreater(num1, num2) {
+    if (num1 > num2) {
+        console.log(num1 + " is greater than " + num2);
+    } else if (num2 > num1) {
+        console.log(num2 + " is greater than " + num1);
+    } else {
+        console.log("Both numbers are equal.");
+    }
+}
+
+// Example usage
+findGreater(10, 20);  // Output: 20 is greater than 10
+findGreater(50, 25);  // Output: 50 is greater than 25
+findGreater(30, 30);  // Output: Both numbers are equal
+</script><hr>
+
+<h1>Task 28</h1>
+<h2>Use switch to build a simple calculator (+, -, *, /)</h2>
+<script>
+function calculator(num1, num2, operator) {
+    let result;
+
+    switch (operator) {
+        case '+':
+            result = num1 + num2;
+            break;
+        case '-':
+            result = num1 - num2;
+            break;
+        case '*':
+            result = num1 * num2;
+            break;
+        case '/':
+            if (num2 !== 0) {
+                result = num1 / num2;
+            } else {
+                return "Error: Division by zero!";
+            }
+            break;
+        default:
+            return "Invalid operator!";
+    }
+
+    return "Result: " + result;
+}
+
+// Example usage
+console.log(calculator(10, 5, '+')); // 15
+console.log(calculator(10, 5, '-')); // 5
+console.log(calculator(10, 5, '*')); // 50
+console.log(calculator(10, 5, '/')); // 2
+console.log(calculator(10, 0, '/')); // Error: Division by zero
+console.log(calculator(10, 5, '%')); // Invalid operator
+</script><hr>
+
+<h1>Task 29</h1>
+<h2>Use ternary operator to determine if a number is negative or not</h2>
+<script>
+let nuM = -7;
+
+// Using ternary operator
+let Result = (nuM < 0) ? "Negative number" : "Not a negative number";
+
+console.log("Number: " + nuM);
+console.log(Result);
+</script><hr>
+
+<h1>Task 30</h1>
+<h2>Create a program to categorize age: child (<13), teen (13–19), adult (20–59), senior (60+)</h2>
+
+<script>
+function categorizeAge(age) {
+    if (age < 13) {
+        console.log("Age " + age + ": Child");
+    } else if (age >= 13 && age <= 19) {
+        console.log("Age " + age + ": Teen");
+    } else if (age >= 20 && age <= 59) {
+        console.log("Age " + age + ": Adult");
+    } else if (age >= 60) {
+        console.log("Age " + age + ": Senior");
+    } else {
+        console.log("Invalid age");
+    }
+}
+
+// Example usage
+categorizeAge(10);  // Output: Age 10: Child
+categorizeAge(16);  // Output: Age 16: Teen
+categorizeAge(35);  // Output: Age 35: Adult
+categorizeAge(70);  // Output: Age 70: Senior
+categorizeAge(-5);  // Output: Invalid age
+</script><hr>
+
+<h1>Task 31</h1>
+<h2>Check if a string is empty using if statement</h2>
+
+<script>
+function checkEmptyString(str) {
+    if (str === "") {
+        console.log("The string is empty.");
+    } else {
+        console.log("The string is not empty. Value: " + str);
+    }
+}
+
+// Example usage
+checkEmptyString("");          // Output: The string is empty.
+checkEmptyString("Hello");     // Output: The string is not empty. Value: Hello
+</script><hr>
+
+<h1>Task 32</h1>
+<h2>Use switch to determine the number of days in a given month (by name)</h2>
+<script>
+function daysInMonth(month) {
+    // Convert month to lowercase for case-insensitive comparison
+    month = month.toLowerCase();
+    let days;
+
+    switch (month) {
+        case "january":
+        case "march":
+        case "may":
+        case "july":
+        case "august":
+        case "october":
+        case "december":
+            days = 31;
+            break;
+        case "april":
+        case "june":
+        case "september":
+        case "november":
+            days = 30;
+            break;
+        case "february":
+            days = 28; // Ignoring leap year for simplicity
+            break;
+        default:
+            console.log("Invalid month name!");
+            return;
+    }
+
+    console.log(month.charAt(0).toUpperCase() + month.slice(1) + " has " + days + " days.");
+}
+
+// Example usage
+daysInMonth("January");   // Output: January has 31 days.
+daysInMonth("february");  // Output: February has 28 days.
+daysInMonth("April");     // Output: April has 30 days.
+daysInMonth("abc");       // Output: Invalid month name!
+</script><hr>
+
+<h1>Task 33</h1>
+<h2>Use if-else to check whether a triangle is valid (sum of 3 angles = 180)</h2>
+<script>
+function isValidTriangle(angle1, angle2, angle3) {
+    // Check if sum of angles is 180
+    if (angle1 + angle2 + angle3 === 180) {
+        console.log("The triangle is valid.");
+    } else {
+        console.log("The triangle is NOT valid.");
+    }
+}
+
+// Example usage
+isValidTriangle(60, 60, 60);   // Output: The triangle is valid.
+isValidTriangle(90, 45, 45);   // Output: The triangle is valid.
+isValidTriangle(100, 50, 40);  // Output: The triangle is NOT valid.
+</script><hr>
+
+<h1>Task 34</h1>
+<h2>Print the first 10 multiples of 3</h2>
+<script>
+let numbeR = 3;
+console.log("First 10 multiples of 3:");
+
+for (let i = 1; i <= 10; i++) {
+    console.log(numbeR * i);
+}
+</script><hr>
+
+<h1>Task 35</h1>
+<h2>Create a countdown timer (from 10 to 1 using while loop)</h2>
+
+<script>
+let count = 10;
+console.log("Countdown from 10 to 1:");
+
+while (count >= 1) {
+    console.log(count);
+    count--; // decrement by 1
+}
+console.log("Blast off!");
+</script>
+
+</body>
+</html>
